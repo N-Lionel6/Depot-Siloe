@@ -1,0 +1,24 @@
+DÉPÔT SILOÉ — PROJET ANDROID (SOURCE POUR GÉNÉRER L’APK)
+
+Ce dossier est un projet Android Studio, pas encore un fichier APK compilé.
+
+Générer l’APK :
+1. Sur un ordinateur, installer Android Studio.
+2. Décompresser ce dossier.
+3. Dans Android Studio, choisir Open puis sélectionner le dossier Depot_Siloe_Android.
+4. Laisser Android Studio synchroniser Gradle et installer les composants SDK demandés.
+5. Menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. Android Studio génère l’APK dans app/build/outputs/apk/debug/app-debug.apk.
+
+Installer sur Android :
+- Transférer app-debug.apk sur le téléphone.
+- Ouvrir le fichier et autoriser temporairement l’installation depuis cette source si Android le demande.
+
+Fonctionnement hors connexion :
+- L’application et ses fonctions de gestion sont embarquées dans les ressources locales de l’APK.
+- Les données restent stockées localement dans le WebView de cet appareil. Éviter d’effacer les données de l’application.
+- Le module de lecture OCR des factures fait encore appel à des bibliothèques hébergées en ligne : cette partie ne sera pas garantie hors connexion. Les fonctions principales de stock, entrées et sorties sont utilisables hors connexion.
+- L’accès Internet est autorisé uniquement pour les fonctionnalités qui chargent encore des ressources externes (notamment OCR).
+
+Important :
+- Il faut Android Studio + Android SDK pour compiler le vrai APK. Cet environnement de préparation ne possède pas le SDK Android ni Gradle ; aucun APK compilé n’est donc inclus dans ce ZIP.
